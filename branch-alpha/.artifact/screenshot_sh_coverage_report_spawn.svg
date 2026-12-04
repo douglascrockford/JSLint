@@ -245,7 +245,7 @@
     textLength="768"
     x="10"
     y="890"
->up to date, audited 487 packages in 2s                                                           </tspan>
+>up to date, audited 487 packages in 3s                                                           </tspan>
 <tspan
     lengthAdjust="spacingAndGlyphs"
     textLength="768"
@@ -275,7 +275,7 @@
     textLength="768"
     x="10"
     y="1000"
->27 vulnerabilities (1 low, 6 moderate, 17 high, 3 critical)                                      </tspan>
+>28 vulnerabilities (1 low, 6 moderate, 17 high, 4 critical)                                      </tspan>
 <tspan
     lengthAdjust="spacingAndGlyphs"
     textLength="768"
